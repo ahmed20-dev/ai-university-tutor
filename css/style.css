@@ -1,0 +1,24 @@
+/* Box sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Remove default margins */
+* {
+  margin: 0;
+}
+
+/* Remove link underlines */
+a {
+  text-decoration: none;
+}
+
+/* Responsive images and graphics */
+img,
+picture,
+svg {
+  max-width: 100%;
+  display: block;
+}
